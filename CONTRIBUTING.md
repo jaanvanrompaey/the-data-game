@@ -154,7 +154,6 @@ Contributors will be:
 - Listed in the README
 - Credited in release notes
 
-## Code of Conduct
 
 ## Thank You!
 

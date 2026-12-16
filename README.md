@@ -136,7 +136,7 @@ The best way to contribute is to tell your friends and help more people understa
 
 > **Disclaimer:** The data-worth figures are a rough average/estimation derived from US & UK national representation surveys (YouGov). They are for educational purposes and are not a real-world price.
 
-## ⚙️ Settings
+## Settings
 
 You can adjust your profile values — and therefore your data worth — at any time from the extension popup.
 
